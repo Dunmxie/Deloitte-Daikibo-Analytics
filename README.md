@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏭 Macora Industries — Operational Intelligence & Pay Equity Audit
+# 🏭 Macora Industries: Operational Intelligence & Pay Equity Audit
 ### Deloitte-Style Data Analytics Engagement | End-to-End Portfolio Project
 
 ![Tool](https://img.shields.io/badge/Tool-Tableau-blue)
@@ -16,14 +16,14 @@
 
 - [Executive Summary](#-executive-summary)
 - [Project Structure](#-project-structure)
-- [Workstream 1 — Factory Telemetry & Downtime Analysis](#-workstream-1--factory-telemetry--downtime-analysis)
+- [Workstream 1: Factory Telemetry & Downtime Analysis](#-workstream-1--factory-telemetry--downtime-analysis)
   - [Business Problem](#-business-problem)
   - [Data Architecture & Parsing Challenge](#-data-architecture--parsing-challenge)
   - [Technical Methodology & Feature Engineering](#️-technical-methodology--feature-engineering)
   - [Core Findings](#-core-findings)
   - [Strategic Operational Insights](#-strategic-operational-insights)
   - [Dashboard Interface](#️-dashboard-interface)
-- [Workstream 2 — Pay Equity Forensic Analysis](#️-workstream-2--pay-equity-forensic-analysis)
+- [Workstream 2: Pay Equity Forensic Analysis](#️-workstream-2--pay-equity-forensic-analysis)
   - [Business Problem](#-business-problem-1)
   - [Forensic Logic Design & Exception Handling](#️-forensic-logic-design--exception-handling)
   - [Classification Summary](#-classification-summary)
@@ -84,7 +84,7 @@ graph TD
 
 ---
 
-## 🔍 Workstream 1 — Factory Telemetry & Downtime Analysis
+## 🔍 Workstream 1: Factory Telemetry & Downtime Analysis
 
 ### 🎯 Business Problem
 Daikibo Industrials experienced recurring, undocumented production drops across its global operations. Management lacked centralized operational visibility to track real-time machinery health, quantify bottom-line temporal losses, or determine whether operational bottlenecks stemmed from localized mechanical asset failures or systemic regional management deficiencies.
@@ -161,7 +161,7 @@ Daikibo Industrials experienced recurring, undocumented production drops across 
 
 ---
 
-## ⚖️ Workstream 2 — Pay Equity Forensic Analysis
+## ⚖️ Workstream 2: Pay Equity Forensic Analysis
 
 ### 🎯 Business Problem
 
@@ -181,7 +181,7 @@ The algorithmic execution handles boundary limits by validating the tight, conti
 
 **Divergent Variance Capture:** The `OR` string mitigates logic fragmentation by grouping extreme negative and positive variants (severe under- and over-compensation) into a single actionable risk vector.
 
-**Audit-Trail Integrity Preservation:** Zero data rows were trimmed, imputed, or dropped — indicating excellent data governance and a healthy data ecosystem. The analytical logic processes the full payroll population to ensure uncompromised audit compliance.
+**Audit-Trail Integrity Preservation:** Zero data rows were trimmed, imputed, or dropped, indicating excellent data governance and a healthy data ecosystem. The analytical logic processes the full payroll population to ensure uncompromised audit compliance.
 
 > 📄 Full classification logic, edge-case handling & audit findings → [`docs/equality-analysis.md`](docs/equality-analysis.md)
 
